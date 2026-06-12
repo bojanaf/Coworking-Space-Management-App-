@@ -1,0 +1,2 @@
+HubSpace
+Host=localhost;Port=5432;Database=projekat1;Username=postgres;Password=password;
